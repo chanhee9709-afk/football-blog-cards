@@ -1,0 +1,33 @@
+{
+ "title": "[테스트2] 절전 깨우기 예약 발행 확인용 비공개 글 (삭제 예정)",
+ "category": "축구 상식",
+ "publish_at": "2026-12-03 17:50",
+ "visibility": "비공개",
+ "threads_text": "",
+ "thumbnail_text": [],
+ "tags": [
+  "테스트"
+ ],
+ "sources": [],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "test-cover.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이 글은 출근 시간 예약 발행 자동화를 확인하는 비공개 테스트 글이에요. 확인 후 지울게요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "#테스트"
+  }
+ ]
+}
