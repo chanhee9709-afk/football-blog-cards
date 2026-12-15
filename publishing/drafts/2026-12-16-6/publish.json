@@ -1,0 +1,351 @@
+{
+ "title": "PSG 선다운스 프리뷰, 인터컨티넨탈컵 2연패 막힐까",
+ "category": "일정·프리뷰",
+ "publish_at": "2026-12-16 07:30",
+ "visibility": null,
+ "threads_text": "",
+ "thumbnail_text": [
+  "PSG 2연패 도전,",
+  "팔메이라스 잡은 선다운스 변수"
+ ],
+ "tags": [
+  "PSG",
+  "PSG선다운스",
+  "파리생제르맹",
+  "마멜로디선다운스",
+  "선다운스",
+  "인터컨티넨탈컵",
+  "인터컨티넨탈컵결승",
+  "FIFA인터컨티넨탈컵",
+  "루이스엔리케",
+  "뎀벨레",
+  "하키미",
+  "비티냐",
+  "크바라츠헬리아",
+  "두에",
+  "팔메이라스",
+  "클럽월드컵",
+  "리그1",
+  "해외축구",
+  "해축"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "2026-12-16-PSG인터컨티넨탈컵프리뷰-썸네일.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "PSG 선다운스 경기가 12월 17일(목) 새벽 1시, 카타르 아흐마드 빈 알리 스타디움에서 열려요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2026 FIFA 인터컨티넨탈컵 결승이에요. 각 대륙 클럽 챔피언 가운데 마지막 두 팀이 세계 정상을 다퉈요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "PSG는 지난해 같은 경기장에서 이 대회 결승을 이겼고, 올해는 2연패에 도전해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "상대 마멜로디 선다운스는 남미 챔피언 팔메이라스를 승부차기로 꺾고 올라온 남아공 팀이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "두 팀의 흐름과 결장자, 포메이션 맞대결, 그리고 제 예상까지 차례로 볼게요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-16-PSG인터컨티넨탈컵프리뷰-fig-1.png",
+   "caption": "인터컨티넨탈컵 결승 정보와 두 팀이 올라온 길"
+  },
+  {
+   "type": "quote",
+   "style": "frame",
+   "text": "인터컨티넨탈컵 결승 방식: PSG는 직행, 선다운스는 두 관문"
+  },
+  {
+   "type": "text",
+   "text": "인터컨티넨탈컵은 단판이에요. 90분에 비기면 연장, 그래도 같으면 승부차기로 우승팀을 가려요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "PSG는 유럽 챔피언 자격으로 결승에 바로 올라왔어요(API-Football 대진 기준).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선다운스는 두 경기를 거쳤어요. 9월 프리토리아에서 사우디의 알아흘리를 2-1로 꺾었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "로이터(9월 20일)는 이 경기를 아프리카와 아시아·태평양 챔피언이 붙는 관문으로 소개했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이어 12월 13일 도하에서 팔메이라스와 120분 0-0으로 비긴 뒤 승부차기 5-4로 이겼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "근데 이거 처음 보면 헷갈리죠. 유럽 팀만 결승에 직행하는 구조라 PSG는 이번이 대회 첫 경기예요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "PSG와 선다운스, 요즘 흐름은 어떤가"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-16-PSG인터컨티넨탈컵프리뷰-fig-2.png",
+   "caption": "두 팀 최근 공식전 5경기"
+  },
+  {
+   "type": "text",
+   "text": "PSG는 최근 공식전 5경기 3승 2무, 9골 3실점이에요(API-Football). 그중 세 경기가 무실점이었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "리그1에선 14경기 11승 2무 1패, 승점 35로 1위예요. 2위 마르세유와 8점 차예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "직전 파리 FC와의 더비는 비티냐의 페널티킥과 은잔투의 골로 2-0으로 이겼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선다운스는 남아공 리그 1위(12경기 승점 32)지만 최근 5경기는 2승 1무 2패예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "11월엔 CAF 슈퍼컵에서 USM 알제에 1-3, 리그컵에서 카이저 치프스에 1-2로 졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선다운스는 국내 팬에게도 낯설지 않아요. 지난해 클럽 월드컵에서 울산을 1-0으로 꺾은 팀이에요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "원인 분석: 선다운스는 어떻게 팔메이라스를 버텼나"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-16-PSG인터컨티넨탈컵프리뷰-fig-3.png",
+   "caption": "PSG 결장자와 변수"
+  },
+  {
+   "type": "text",
+   "text": "선다운스 팔메이라스전 기록을 보면 이긴 경기라기보다 버틴 경기예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "① 5-4-1로 내려앉았어요. 윙백 두 명이 수비 라인까지 내려와 뒤에 다섯 명이 섰어요(API-Football 선발 그리드).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 슈팅은 15대 26, 기대득점(xG)은 0.58대 2.71로 크게 밀렸어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 대신 골키퍼 윌리엄스가 선방 7개로 평점 8.8을 받았고, 아옌데가 패스 100개 중 96개를 성공하며 공을 지켰어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선다운스 감독은 미겔 카르도주이고, PSG 감독은 루이스 엔리케예요(API-Football).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "PSG는 반대로 왼쪽 공격이 비었어요. 크바라츠헬리아와 두에가 모두 무릎 십자인대 부상으로 결장 명단에 올라 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그래서 이번 시즌 공식전 9골의 페란 토레스와 6골 7도움의 뎀벨레가 공격을 이끌 가능성이 커요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "PSG 선다운스 예상 선발과 포메이션 맞대결"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-16-PSG인터컨티넨탈컵프리뷰-fig-4.png",
+   "caption": "PSG 선다운스 예상 포메이션 맞대결"
+  },
+  {
+   "type": "text",
+   "text": "제 예상 PSG 선발은 사포노프, 누누 멘드스·파초·마르키뉴스·하키미의 4백이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "중원은 파비안 루이스·비티냐·네베스, 앞은 페란 토레스·뎀벨레·아클리우슈의 4-3-3으로 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "파비안 루이스는 12월 8일 허벅지로 빠졌지만 파리 FC전에 교체로 뛰어 출전이 가능해 보여요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선다운스는 팔메이라스전과 같은 5-4-1을 예상해요. 알아흘리전 2골의 산투스는 4강 명단에 없었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "열쇠는 오른쪽이에요. 하키미가 높이 올라가 선다운스 왼쪽 윙백 모디바와 2대1을 만들면 5백이 벌어져요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "관전 포인트"
+  },
+  {
+   "type": "text",
+   "text": "PSG 입장에서는",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "① 크바라츠헬리아·두에 없는 왼쪽, 페란 토레스가 5백을 흔들 수 있을까?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 애스턴 빌라전처럼 점유율 63%에도 유효 슈팅 1개에 그치는 장면이 또 나올까?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선다운스 입장에서는",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 팔메이라스전 선방 7개의 윌리엄스, 유럽 챔피언 상대로도 버틸까?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "④ 120분과 승부차기를 치른 지 나흘, 체력이 후반까지 남아 있을까?",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "제임스의 생각: PSG 선다운스 스코어 예상"
+  },
+  {
+   "type": "text",
+   "text": "제 예상은 PSG 2대 0 선다운스예요.",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "첫째, PSG는 최근 5경기 3실점으로 수비가 안정적이에요. 선다운스는 팔메이라스전 xG가 0.58에 그쳤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "둘째, 선다운스는 나흘 전 120분을 뛰었어요. 5백이 버티는 시간이 짧아지는 후반에 PSG 골이 나온다고 봐요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "셋째, 득점은 뎀벨레와 페란 토레스가 하나씩 넣는다고 볼게요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 PSG는 지난해 결승도 1-1 뒤 승부차기로 이겼어요. 선다운스가 0-0을 오래 끌면 같은 흐름이 될 수 있어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-16-PSG인터컨티넨탈컵프리뷰-tab-1.png",
+   "caption": "제임스의 생각, 생각을 바꿀 조건"
+  },
+  {
+   "type": "text",
+   "text": "하나만 나오면 지켜보고, 둘 이상 겹치면 예상을 바꿔요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여러분은 PSG가 인터컨티넨탈컵 2연패에 성공할 것 같나요, 아니면 선다운스가 또 한 번 이변을 만들까요? 예상 스코어를 댓글로 남겨 주세요!",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 대회 일정·결과, 경기 기록, 선발 명단·그리드·감독, 결장 명단, 선수 시즌 기록, 리그 순위는 API-Football(12월 16일 07:00 KST 기준)이에요. 경기 시간은 한국 시간이에요. 선다운스-알아흘리전과 대회 방식은 로이터(9월 20일), 지난해 결승 결과는 더 내셔널(2025년 12월 18일) 보도예요. 크바라츠헬리아 부상과 선다운스-울산전은 국내 보도예요. PSG 예상 선발과 위치, 스코어는 제 분석이에요. 썸네일은 직접 만든 엠블럼 카드예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "함께 보면 좋은 글",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "· PSG 로마 프리뷰, 두에·크바라츠헬리아 모두 OUT…뎀벨레 홀로 남은 전승 PSG, 막판에 무너지는 '세리에A 무패' 로마 뚫을까",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224489812617"
+  },
+  {
+   "type": "text",
+   "text": "· 뎀벨레 PSG 로마 평점, 교체 3분 만에 PK골 넣었는데…가스페리니 맨마킹에 막힌 PSG, 말런 PK에 결국 첫 무승부",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224492690142"
+  },
+  {
+   "type": "text",
+   "text": "출처: API-Football(대회 일정·결과, 경기 기록, 선발 명단·그리드·감독, 결장 명단, 선수 시즌 기록, 리그 순위, 12월 16일 07:00 KST 기준), 로이터(9월 20일, 선다운스-알아흘리전과 대회 방식), 더 내셔널(2025년 12월 18일, 지난해 결승), 국내 언론 보도(크바라츠헬리아 부상, 선다운스 클럽 월드컵 울산전) (기록은 2026-12-16 07:00 KST 기준)",
+   "small": true
+  },
+  {
+   "type": "text",
+   "text": "#PSG #PSG선다운스 #파리생제르맹 #마멜로디선다운스 #선다운스 #인터컨티넨탈컵 #인터컨티넨탈컵결승 #FIFA인터컨티넨탈컵 #루이스엔리케 #뎀벨레 #하키미 #비티냐 #크바라츠헬리아 #두에 #팔메이라스 #클럽월드컵 #리그1 #해외축구 #해축"
+  }
+ ],
+ "sources": [
+  "https://www.api-football.com/",
+  "https://www.thestar.com.my/sport/football/2026/09/20/soccer-african-champions-beat-asian-counterparts-to-advance-in-inter-continental-cup",
+  "https://www.thenationalnews.com/sport/football/2025/12/18/psg-beat-flamengo-on-penalties-to-win-intercontinental-cup"
+ ]
+}
