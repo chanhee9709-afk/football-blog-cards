@@ -1,0 +1,416 @@
+{
+ "title": "1월 이적시장 루머, 맨유 슐로터베크·발데 진짜일까?",
+ "category": "이적시장",
+ "publish_at": "2026-12-18 07:30",
+ "visibility": null,
+ "threads_text": "",
+ "thumbnail_text": [
+  "맨유 수비 보강·발데·누사,",
+  "빅클럽 루머 진짜는?"
+ ],
+ "tags": [
+  "1월이적시장",
+  "1월이적시장루머",
+  "겨울이적시장",
+  "이적시장루머",
+  "맨유이적시장",
+  "맨유",
+  "슐로터베크",
+  "콴사",
+  "리버풀",
+  "첼시",
+  "아스널",
+  "누사",
+  "맨시티",
+  "아이트누리",
+  "바르셀로나",
+  "발데",
+  "레알마드리드",
+  "엔드릭",
+  "해외축구",
+  "해축"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "2026-12-18-1월이적시장빅클럽루머-썸네일.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "1월 이적시장 루머가 하루에도 수십 개씩 쏟아지고 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그래서 오늘은 맨유·리버풀·아스널·첼시·맨시티·바르사·레알 7팀만 골라, 최근 1주 보도를 출처별로 나눴어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "1티어 기자·매체와 감독·본인 발언만 사실로 다루고, 나머지 소문은 기록으로 반박할게요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "감독과 소속은 API-Football 기록으로 다시 확인했어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "line",
+   "text": "출처 등급: ① 공식 발표·감독·본인·구단 발언 ② 1티어 기자·매체(로마노, 디 애슬레틱, 스카이, 인디펜던트, ESPN 등) ③ 그 밖·한 곳에서만 나온 보도"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-18-1월이적시장빅클럽루머-fig-1.png",
+   "caption": "빅클럽 7팀 이번 주 핵심 소식 한눈에"
+  },
+  {
+   "type": "quote",
+   "style": "frame",
+   "text": "1월 이적시장 루머 한눈에: 합의된 이적은 아직 0건"
+  },
+  {
+   "type": "text",
+   "text": "이번 주 가장 바쁜 팀은 맨유예요. 영입 후보만 자리별로 6~7명이 나왔어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "리버풀·첼시는 레버쿠젠 수비수 콴사를 두고 맨유와 3파전이에요(스카이, ESPN 12월 18일 인용).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "리버풀·맨시티·레알은 감독이, 바르사 발데는 본인이, 아스널 1순위 누사는 라이프치히 구단이 직접 입을 열었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "근데 이거 처음 보면 헷갈리죠. '관심'과 '협상'과 '합의'는 완전히 다른 단계예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이번 주 7팀 소식 중 '합의'까지 간 이적은 하나도 없어요. 아직은 전부 관심이나 문의 단계예요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-18-1월이적시장빅클럽루머-fig-2.png",
+   "caption": "맨유 1월 이적시장 후보와 출처 등급"
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "맨유 1월 이적시장 루머: 센터백과 왼쪽 풀백이 먼저"
+  },
+  {
+   "type": "text",
+   "text": "맨유(포체티노 감독)는 15경기 32실점으로 19위예요(API-Football).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "센터백 후보는 도르트문트의 슐로터베크예요. 인디펜던트는 슐로터베크가 맨유행에 열려 있고, 이적료는 약 7천만 유로라고 전했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "가디언은 알나스르 수비수 시마칸의 시즌 끝까지 임대를 논의 중이라고 했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "왼쪽 풀백은 뉴캐슬 루이스 홀, 풀럼 로빈슨이 핵심 후보예요(스카이, 출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 스카이는 예산 때문에 쉽지 않다고 덧붙였어요. 로빈슨은 계약이 18개월 남아 홀보다 현실적이라는 평가예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "나갈 쪽은 지르크지예요. 스카이는 에버턴이 여전히 관심을 보인다고 전했어요. 지르크지는 리그 11경기 중 선발이 3번뿐이에요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "원인 분석: 왜 맨유는 수비부터 사려 하나"
+  },
+  {
+   "type": "text",
+   "text": "① 실점이 리그 최하위권이에요. 32실점은 팰리스(36실점)·코번트리(33실점) 다음으로 많아요(API-Football 순위).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 공격은 이미 사람이 있어요. 맨유가 노리던 니코 파스(코모)는 시즌 끝까지 코모에 남는다고 로마노가 전했어요(12월 14일).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "코모 회장도 \"니코 파스의 거취는 레알에 달렸다\"고 말했어요. 레알은 2027년 여름 다시 데려올 수 있는 조항을 갖고 있어요(ESPN 12월 16일, 출처 ①).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 돈이 한정돼 있어요. 스카이 보도처럼 1월 영입은 여름에 쓸 돈을 앞당겨 쓰는 구조예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그래서 제가 보기엔 맨유가 1월에 데려올 수 있는 건 1~2명이고, 그 1순위는 수비예요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "리버풀·첼시 루머: 콴사 쟁탈전과 이라올라의 선 긋기"
+  },
+  {
+   "type": "text",
+   "text": "콴사(레버쿠젠)는 이번 주 빅클럽 셋이 동시에 엮인 선수예요. 스카이는 첼시·맨유·리버풀이 경쟁한다고 전했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "리버풀은 콴사를 7천만 유로에 다시 데려올 수 있는 조항이 있어요. 다만 레버쿠젠은 아직 팔 생각이 없다고 해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이라올라 리버풀 감독은 \"단기 해결책은 영입하지 않는다, 구단은 시장에서 움직이고 있다\"고 말했어요(ESPN 12월 16일, 출처 ①).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "스카이는 리버풀이 모나코 미드필더 라민 카마라에게도 관심을 이어 간다고 전했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "첼시(사비 알론소 감독)는 로마 미드필더 마누 코네를 다시 노려요. 라 레푸블리카는 로마가 최소 6천만 유로를 원한다고 했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "아스널·맨시티 루머: 누사는 비싸고, 아이트누리는 안 뛴다"
+  },
+  {
+   "type": "text",
+   "text": "아스널(아르테타 감독)의 1순위 누사는 1월에 오기 어려워 보여요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "더 타임스는 구단 기록인 1억 2천만 유로 넘게 써야 한다고 했고, 레퀴프는 PSG도 뛰어들었다고 전했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여기에 디 애슬레틱은 라이프치히 셰퍼 단장이 \"겨울 이후에도 누사는 남는다\"고 말했다고 전했어요(국내 매체 12월 18일 인용, 출처 ①).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "누사는 분데스리가 13경기 5골 7도움이에요(API-Football). 라이프치히가 팔 이유가 없는 숫자예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "맨시티(마레스카 감독)는 아이트누리가 리그에서 한 번도 뛰지 못했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "마레스카 감독은 \"아직 떠나겠다고 말한 선수는 없다\"면서도 \"그 자리엔 그바르디올과 오라일리가 있다\"고 했어요(ESPN 12월 16일, 출처 ①).",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-18-1월이적시장빅클럽루머-fig-3.png",
+   "caption": "이적설 주인공들의 리그 출전 시간"
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "바르사·레알 루머: 발데는 열어 두고, 엔드릭은 잠갔다"
+  },
+  {
+   "type": "text",
+   "text": "발데(바르사)는 리그 4경기 132분, 선발이 한 번도 없어요(API-Football).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "발데는 TV3 인터뷰에서 \"지금은 바르사에 집중하고, 무슨 일이 생기든 받아들이겠다\"고 했어요. 에이전트 멘데스도 \"바르사에 달렸다\"고 말했어요(ESPN 12월 16일, 출처 ①).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "토크스포츠는 발데 측이 리버풀에 먼저 의사를 물었고, 맨유와 경쟁 구도라고 전했어요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "레알(무리뉴 감독)은 반대예요. 무리뉴 감독은 밀란행 이야기가 나오는 엔드릭에 대해 \"선수는 남는다\"고 못 박았어요(ESPN 12월 17일, 출처 ①).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "엔드릭은 리그 6경기 130분이라, 출전 시간 불만은 계속될 수 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "음바페는 로마노가 DAZN에 \"2027년 재계약 협상을 연다\"고 전했어요. 현재 계약은 2029년까지예요(출처 ②).",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "저신뢰 소문 팩트체크: 홀란·오시멘·하베르츠"
+  },
+  {
+   "type": "text",
+   "text": "홀란 바르사행은 카데나 세르와 프랑스 풋메르카토 보도예요(출처 ③). 홀란은 2034년까지 맨시티와 계약돼 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "라포르타 회장이 홀란을 언급하긴 했지만, 2022년 영입 실패 이야기였어요(ESPN 12월 14일). 지금 영입 의사를 밝힌 게 아니에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "맨유의 오시멘·마타노비치 영입설은 팀토크 단독이에요(출처 ③). 스카이가 말한 예산 사정과 수비 우선순위를 보면 1월엔 어렵다고 봐요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "하베르츠 바이에른행은 빌트 보도예요(출처 ③). 하베르츠는 아스널에서 리그 15경기 중 13경기를 선발로 뛰었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "선두 아스널이 1월에 주전 공격수를 내줄 이유는 지금 기록에선 보이지 않아요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "제임스의 생각"
+  },
+  {
+   "type": "text",
+   "text": "저는 7팀 중 1월에 실제로 큰 영입을 할 팀은 맨유 하나라고 봐요.",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "첫째, 맨유만 급해요. 19위에 32실점이라, 수비수 한 명은 1월 안에 와야 해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "둘째, 나머지는 문이 닫혀 있어요. 누사는 라이프치히가, 엔드릭은 무리뉴 감독이, 니코 파스는 코모가 직접 막았어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 발데는 다를 수 있어요. 본인과 에이전트, 바르사 모두 문을 열어 둔 유일한 경우예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "제 예상은 맨유 센터백 1명(시마칸 임대 쪽)과 발데의 프리미어리그행이에요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-18-1월이적시장빅클럽루머-tab-1.png",
+   "caption": "제임스의 생각, 생각을 바꿀 조건"
+  },
+  {
+   "type": "text",
+   "text": "하나만 나오면 지켜보고, 둘 이상 겹치면 예상을 바꿀게요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여러분은 1월 이적시장에서 가장 먼저 오피셜이 나올 팀이 어디라고 보시나요? 댓글로 알려 주세요!",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 이적 보도는 ESPN 이적 소식(12월 14·16·17·18일 KST)이 인용한 인디펜던트·가디언·스카이·더 타임스·레퀴프·토크스포츠·라 레푸블리카·로마노 보도와, ESPN 기사 속 감독·구단·본인 발언 기준이에요. 누사 관련 디 애슬레틱 보도는 국내 매체(12월 18일) 인용이에요. 순위·감독·소속·출전 기록은 API-Football(12월 18일 07:00 KST)이에요. 출처 등급과 예상은 제 판단이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 썸네일은 직접 만든 엠블럼 카드예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "함께 보면 좋은 글",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "· 김민재 이적설 반전? 1월 이적시장 D-16 코리안리거 거취",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224518311314"
+  },
+  {
+   "type": "text",
+   "text": "· 김민재 1월 이적설 진짜일까? 맨유 7인 리스트·홀란·포든까지…겨울 이적시장 굵직한 찌라시 7개 팩트체크",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224508643030"
+  },
+  {
+   "type": "text",
+   "text": "· 맨유 강등 가나? 32실점 수비진, 범인은 따로 있었다 ①",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224515651812"
+  },
+  {
+   "type": "text",
+   "text": "출처: ESPN 이적 소식(12월 14·16·17·18일 KST: 인디펜던트·가디언·스카이·더 타임스·레퀴프·토크스포츠·라 레푸블리카·로마노 인용, 저신뢰 팀토크·빌트·카데나 세르 포함), ESPN 감독·구단 발언 기사(이라올라·마레스카·무리뉴·발데·멘데스·코모 회장·라포르타, 12월 14~17일), 국내 매체(디 애슬레틱 12월 18일 누사 보도 인용), API-Football(순위·감독·스쿼드·선수 시즌 기록, 12월 18일 07:00 KST) (기록은 2026-12-18 07:00 KST 기준)",
+   "small": true
+  },
+  {
+   "type": "text",
+   "text": "#1월이적시장 #1월이적시장루머 #겨울이적시장 #이적시장루머 #맨유이적시장 #맨유 #슐로터베크 #콴사 #리버풀 #첼시 #아스널 #누사 #맨시티 #아이트누리 #바르셀로나 #발데 #레알마드리드 #엔드릭 #해외축구 #해축"
+  }
+ ],
+ "sources": [
+  "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+  "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+  "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
+  "https://www.espn.com/soccer/story/_/id/50789420/liverpool-andoni-iraola-transfer-window-injuries-news",
+  "https://www.espn.com/soccer/story/_/id/50798237/barcelona-alejandro-balde-transfer-rumours-news",
+  "https://www.espn.com/soccer/story/_/id/50799872/madrid-mourinho-blasts-endrick-entourage-not-helping-him",
+  "https://www.espn.com/soccer/story/_/id/50796799/rayan-ait-nouri-man-city-exit",
+  "https://www.api-football.com/"
+ ]
+}
