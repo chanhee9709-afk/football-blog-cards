@@ -1,0 +1,406 @@
+{
+ "title": "EPL 최고·최악 영입 TOP5, 1위는 의외의 수비수",
+ "category": "데이터로 보는 축구",
+ "publish_at": "2026-12-28 07:30",
+ "visibility": null,
+ "threads_text": "",
+ "thumbnail_text": [
+  "EPL 최고 영입 1위,",
+  "의외의 수비수"
+ ],
+ "tags": [
+  "EPL최고최악영입",
+  "EPL영입생",
+  "EPL이적생",
+  "프리미어리그",
+  "EPL",
+  "판헤케",
+  "엘리엇앤더슨",
+  "부스코비치",
+  "만잠비",
+  "니콜라잭슨",
+  "토트넘",
+  "맨시티",
+  "애스턴빌라",
+  "브라이턴",
+  "첼시",
+  "팔레스트라",
+  "라크루아",
+  "헨더슨",
+  "데이터로보는축구",
+  "해외축구",
+  "해축"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "2026-12-28-EPL영입생결산-썸네일.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "프리미어리그가 17라운드까지 오면서 여름 이적생들의 전반기 성적표가 나왔어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이번 글은 EPL 최고 최악 영입을 기록으로만 골라 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "기준은 API-Football의 리그 평균 평점, 출전 시간, 골·도움이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "최고 TOP5는 900분 이상 뛴 여름 영입생 44명에서, 아쉬운 5명은 빅6 영입생 중 300분 이상 뛴 28명에서 골랐어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-28-EPL영입생결산-fig-1.png",
+   "caption": "EPL 여름 영입생 평점 최고 TOP5와 아쉬운 5명"
+  },
+  {
+   "type": "quote",
+   "style": "frame",
+   "text": "EPL 최고 최악 영입, 1위는 누구일까요?"
+  },
+  {
+   "type": "text",
+   "text": "1위는 토트넘 센터백 판 헤케예요. 16경기 모두 선발로 나와 평균 평점 7.84를 받았어요(API-Football, 12월 28일 기준).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2위는 맨시티 엘리엇 앤더슨(7.41), 3위는 브라이턴 센터백 부스코비치(7.41)예요. 평점이 같아 공격 포인트가 많은 앤더슨을 위에 뒀어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "4위 만잠비(7.38)와 5위 니콜라 잭슨(7.33)은 둘 다 애스턴 빌라 영입생이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이적료는 판 헤케 5,200만 파운드, 앤더슨 1억 1,600만 파운드였어요(스카이스포츠·ESPN). 앤더슨은 영국 선수 최고 이적료 기록이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "영입생 44명의 평균 평점은 6.93이에요. 판 헤케는 이보다 0.91이나 높아요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "근데 이거 처음 보면 헷갈리죠. 1위가 공격수가 아니라 수비수예요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-28-EPL영입생결산-fig-3.png",
+   "caption": "최고·아쉬운 영입 10명의 역할과 핵심 기록"
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "원인 분석: 잘한 다섯은 왜 잘했을까요?"
+  },
+  {
+   "type": "text",
+   "text": "① 감독이 원하는 자리를 그대로 받았어요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "판 헤케는 데 제르비 감독의 4-2-3-1에서 오른쪽 센터백으로 뛰어요. 브라이턴 시절 함께한 감독이 직접 원한 영입이에요(ESPN).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "패스 1,324개를 91% 성공률로 뿌렸고, 경합 173번 중 108번을 이겼어요. 토트넘 실점 17은 리그 공동 4번째로 적어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 앤더슨은 공을 '들고 가는' 수비형 미드필더예요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "마레스카 감독의 4-2-3-1에서 왼쪽 수비형 미드필더로 서요. 드리블 37번 중 26번을 성공했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "경합 221번 중 130번을 이겼고 키패스는 24개예요. 공을 뺏고 앞으로 옮기는 일을 혼자 해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 부스코비치는 브라이턴 최소 실점의 한 축이에요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "18세 부스코비치는 휘르첼러 감독 아래에서 17경기 전부 선발로 뛰었어요. 브라이턴은 17경기 11실점으로 리그 최소 실점이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "토트넘에서 브라이턴으로 옮긴 선수가 토트넘 영입생 바로 뒤에 섰다는 점도 재밌어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-28-EPL영입생결산-fig-2.png",
+   "caption": "출전 시간 대비 공격 포인트"
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "빌라 듀오는 얼마나 깜짝이었을까요?"
+  },
+  {
+   "type": "text",
+   "text": "만잠비는 971분만 뛰고 3골 8도움을 올렸어요. 빅6 영입생 누구보다 90분당 공격 포인트가 많아요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "에메리 감독의 4-2-3-1에서 2선 왼쪽에 서서 안쪽으로 파고들어요. 12월 26일 리즈전 잭슨의 골도 만잠비 도움이었어요(API-Football).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "니콜라 잭슨은 16경기 모두 선발로 10골을 넣었어요. 빌라 리그 31골 중 3분의 1이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "잭슨은 왓킨스가 알힐랄로 떠난 자리를 채우려고 데려온 공격수예요(ESPN). 이적료는 최대 6,500만 파운드였어요(스카이스포츠·ESPN).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "비야레알 시절 스승인 에메리 감독과 다시 만난 것도 컸어요(스카이스포츠).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "첼시를 떠난 공격수가 첼시 영입생 누구보다 많이 넣고 있어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "EPL 최고 최악 영입, 아쉬운 5명은 누구일까요?"
+  },
+  {
+   "type": "text",
+   "text": "빅6 영입생 중 평점이 가장 낮은 건 첼시 오른쪽 풀백 팔레스트라(5.91)예요. 351분, 선발 4번에 그쳤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2위는 첼시 센터백 라크루아(5.98), 3위는 토트넘 센터백 세네시(6.13)예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "4위는 첼시 미드필더 헨더슨(6.28), 5위는 토트넘 미드필더 마테우스 페르난데스(6.36)예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다섯 명 모두 첼시·토트넘 선수예요. 첼시는 300분 이상 뛴 영입생 7명 중 5명이 6.6 아래예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "300분이 안 돼 이번 순위에서 뺀 선수도 있어요. 첼시 콴다(140분), 맨유 발레바(235분)는 아직 기회 자체가 적어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "원인 분석: 첼시·토트넘 영입은 왜 아쉬웠을까요?"
+  },
+  {
+   "type": "text",
+   "text": "① 첼시 수비 자체가 흔들리고 있어요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "첼시는 17경기 30실점으로 리그 상위 10팀 중 가장 많이 내줬어요. 라크루아는 641분 동안 키패스 1개로 빌드업 기여도 적었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "팔레스트라는 구스토가 주전인 오른쪽에서 교체 위주로 뛰었어요. 패스 성공률 77%로 경기 감각을 찾기 어려웠어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 헨더슨은 35세에 첼시 수비형 미드필더를 맡았어요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "알론소 감독은 최근 카이세도 옆에 헨더슨을 세워요. 2골 1도움을 넣었지만 경합은 31번 중 13번만 이겼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 토트넘은 '판 헤케 효과'의 반대편이에요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "판 헤케·판더펜 조합이 굳어지면서 세네시는 벤치에 14번 앉았어요. 마테우스 페르난데스는 토날리 옆에서 892분 동안 공격 포인트가 0이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "토트넘은 17경기 18골로 공격이 약해요. 중원에서 앞으로 나가는 패스가 부족한 게 숫자로 보여요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "제임스의 생각"
+  },
+  {
+   "type": "text",
+   "text": "저는 이번 여름 최고의 영입이 판 헤케, 최고의 '가성비'는 만잠비라고 봐요.",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "첫째, 판 헤케는 1위 평점과 함께 토트넘 수비를 바로 바꿨어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "둘째, 만잠비는 971분에 공격 포인트 11개로 빅6 누구보다 효율이 좋았어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 니콜라 잭슨을 판 첼시의 선택은 후반기에도 계속 비교될 거예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "후반기엔 앤더슨이 평점 1위로 올라선다고 예상해요(제 예상). 맨시티가 우승 경쟁을 하는 만큼 큰 경기에서 빛날 기회가 많아요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-28-EPL영입생결산-tab-1.png",
+   "caption": "제임스의 생각, 생각을 바꿀 조건"
+  },
+  {
+   "type": "text",
+   "text": "하나만 나오면 지켜보고, 둘 이상 겹치면 예상을 바꿔요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여러분이 뽑는 이번 여름 최고 영입은 누구인가요? 댓글로 남겨 주세요!",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "자주 묻는 질문"
+  },
+  {
+   "type": "text",
+   "text": "EPL 영입생 평점은 어떤 기준인가요?",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "API-Football의 리그 경기 평균 평점이에요. 12월 28일 06:30 기준 17라운드까지의 기록이고, 이후 바뀔 수 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "왜 앤더슨과 부스코비치 중 앤더슨이 2위인가요?",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "둘 다 평균 평점 7.41로 같아요. 그래서 공격 포인트가 많은 앤더슨(1골 2도움)을 부스코비치(1골)보다 위에 뒀어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 이적 기록, 선수 시즌 기록·평점, 최근 선발 그리드·감독, 순위는 API-Football(12월 28일 06:30 KST 기준)이에요. 팰리스-아스널 등 기준 시점 이후 끝난 경기는 반영되지 않았을 수 있어요. 이적료는 스카이스포츠와 ESPN이 같은 금액을 보도한 선수만 적었어요. 원인 분석과 예상은 제 분석이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 썸네일: 팀 엠블럼 카드",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "함께 보면 좋은 글",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "· EPL 감독 대이동, 새 감독 11명 전반기 승자는?",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224530072575"
+  },
+  {
+   "type": "text",
+   "text": "· 1월 이적시장 빅클럽 루머, 김민재 이적설 진짜일까?",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224528797176"
+  },
+  {
+   "type": "text",
+   "text": "· 첼시 빌라 평점, 알리송 2골에 10명 상대로도 졌다",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224525975757"
+  },
+  {
+   "type": "text",
+   "text": "출처: API-Football(이적 기록, 선수 시즌 기록·평점, 최근 선발 그리드·감독, 순위, 12월 28일 06:30 KST 기준), 스카이스포츠·ESPN(이적료) (기록은 2026-12-28 06:30 KST 기준)",
+   "small": true
+  },
+  {
+   "type": "text",
+   "text": "#EPL최고최악영입 #EPL영입생 #EPL이적생 #프리미어리그 #EPL #판헤케 #엘리엇앤더슨 #부스코비치 #만잠비 #니콜라잭슨 #토트넘 #맨시티 #애스턴빌라 #브라이턴 #첼시 #팔레스트라 #라크루아 #헨더슨 #데이터로보는축구 #해외축구 #해축"
+  }
+ ],
+ "sources": [
+  "https://www.api-football.com/",
+  "https://www.skysports.com/football/news/11675/13555493/jan-paul-van-hecke-tottenham-sign-brighton-defender-for-lb52m",
+  "https://www.espn.com/soccer/story/_/id/49109441/tottenham-sign-jan-paul-van-hecke-brighton-52m-deal",
+  "https://www.skysports.com/football/news/13558090/elliot-anderson-to-man-city-midfielder-completes-record-breaking-lb116m-transfer-from-nottingham-forest",
+  "https://www.espn.com/soccer/story/_/id/49247312/man-city-announce-deal-sign-elliot-anderson-nottingham-forest",
+  "https://www.skysports.com/football/news/11095/13578279/nicolas-jackson-transfer-news-aston-villa-confirm-club-record-lb65m-signing-as-deal-agreed-to-sign-ibrahim-mbaye-from-psg",
+  "https://www.espn.com/soccer/story/_/id/49754547/aston-villa-transfer-nicolas-jackson-chelsea"
+ ]
+}
