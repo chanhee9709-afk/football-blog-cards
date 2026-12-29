@@ -1,0 +1,356 @@
+{
+ "title": "2026 EPL 최고의 경기는? 데이터로 뽑은 TOP 5",
+ "category": "데이터로 보는 축구",
+ "publish_at": "2026-12-30 07:30",
+ "visibility": null,
+ "threads_text": "",
+ "thumbnail_text": [
+  "1위는 8골 난타전,",
+  "2-4에서 4-4 됐다"
+ ],
+ "tags": [
+  "EPL",
+  "프리미어리그",
+  "2026EPL",
+  "EPL최고의경기",
+  "2026EPL최고의경기",
+  "EPL기록",
+  "EPL역전승",
+  "맨유빌라",
+  "맨유",
+  "애스턴빌라",
+  "도르구",
+  "첼시웨스트햄",
+  "리버풀맨시티",
+  "맨시티",
+  "홀란",
+  "브로베이",
+  "니콜라잭슨",
+  "아스널",
+  "해외축구",
+  "해축"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "2026-12-30-2026EPL최고의경기-썸네일.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2026년 EPL에서 가장 재밌었던 경기는 뭐였을까요?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2026 EPL 최고의 경기를 감이 아니라 숫자로 뽑아 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "1월 1일부터 12월 29일까지 끝난 EPL 364경기를 API-Football 기록으로 하나하나 계산했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "25-26 시즌 1~5월과 26-27 시즌 8~12월을 이어 붙인 '달력 2026' 기준이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "기준은 네 가지예요. 총 골 수, 뒤집은 점수 폭, 점수차, 그리고 마지막 10분의 승부예요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-2026EPL최고의경기-fig-1.png",
+   "caption": "2026년 EPL 최고의 경기 TOP5"
+  },
+  {
+   "type": "quote",
+   "style": "frame",
+   "text": "2026 EPL 최고의 경기 1위: 맨유 4-4 빌라"
+  },
+  {
+   "type": "text",
+   "text": "1위는 11월 9일(월) 새벽 올드 트래퍼드의 맨유 4-4 애스턴 빌라예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2026년 EPL에서 8골이 나온 경기는 딱 두 경기뿐이에요. 그중 승부가 끝까지 흔들린 쪽이 이 경기예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "빌라는 4분 만에 알리송과 니콜라 잭슨의 골로 2-0을 만들었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "맨유는 브루노 페르난데스 PK와 틸레만스 골로 전반에 2-2를 만들었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그런데 빌라가 48분 맥긴 PK, 53분 고레츠카 골로 다시 2-4로 달아났어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "끝은 90분 무렵이었어요. 지르크지와 도르구가 연달아 넣어 4-4가 됐어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-2026EPL최고의경기-fig-2.png",
+   "caption": "맨유 4-4 빌라 득점 흐름"
+  },
+  {
+   "type": "quote",
+   "style": "line",
+   "text": "두 골 차를 두 번 내주고, 두 번 다 따라잡은 경기는 2026년 EPL에서 이 경기뿐이에요"
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "2026 EPL 최고의 경기 2위~5위: 역전, 추가시간, 해트트릭, 6골 차"
+  },
+  {
+   "type": "text",
+   "text": "2위는 2월 1일(일) 첼시 3-2 웨스트햄이에요. 첼시는 보언과 서머빌에게 36분까지 0-2로 끌려갔어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "주앙 페드루, 쿠쿠레야가 따라붙었고 추가시간 엔소 페르난데스가 결승골을 넣었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "두 골 차를 뒤집고 이긴 경기는 2026년 EPL에 두 번뿐이에요. 다른 하나는 팰리스 2-3 번리예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "3위는 2월 9일(월) 리버풀 1-2 맨시티예요. 74분 소보슬라이에게 실점한 맨시티가 84분 베르나르두 실바, 90분 홀란 PK로 뒤집었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "4위는 9월 20일(일) 맨시티 5-3 선덜랜드예요. 선덜랜드 브로베이가 해트트릭을 하고도 졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "5위는 12월 14일(월) 코번트리 0-6 빌라예요. 2026년 EPL 최다 점수차이고, 잭슨이 해트트릭을 했어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "원인 분석: 명승부는 왜 이런 모양이었을까"
+  },
+  {
+   "type": "text",
+   "text": "① 페널티킥이 흐름을 바꿨어요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "맨유 4-4 빌라에서는 PK가 두 번 나왔어요. 리버풀 1-2 맨시티의 결승골도 홀란의 PK였어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 마지막 10분에 골이 몰렸어요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "TOP5 중 세 경기가 81분 이후 골로 결과가 바뀌었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "근데 이거 처음 보면 헷갈리죠. 다섯 경기에서 81분 이후에만 7골이 나왔어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 빌라는 '골을 주고받는 팀'이었어요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "빌라는 TOP5에 두 번 들어갔어요. 2026년 57골을 넣고 49골을 내줘, 경기당 3골 가까이 나온 팀이에요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "역전승 36번, 홈 승률은 40%"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-2026EPL최고의경기-fig-3.png",
+   "caption": "선제 실점 뒤 역전승과 홈·원정 결과"
+  },
+  {
+   "type": "text",
+   "text": "선제골을 내주고 이긴 경기는 2026년 EPL에서 36번이었어요(API-Football 득점 기록으로 직접 계산).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "가장 많이 뒤집은 팀은 크리스털 팰리스로 4번이에요. 그런데 팰리스는 2026년 70실점으로 가장 많이 내준 팀이기도 해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "364경기 중 홈 승리는 147번(40.4%), 원정 승리는 105번(28.8%), 무승부는 112번이었어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "경기당 2.74골이 나왔고, 0-0은 28경기였어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-2026EPL최고의경기-tab-1.png",
+   "caption": "표 구간 · 경기 · 홈 승률 · 원정 승률 · 경기당 골"
+  },
+  {
+   "type": "text",
+   "text": "하반기 들어 홈 승률은 오르고 골도 조금 늘었어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "2026년 달력 기준 1위: 승점 아스널, 득점 맨시티"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-2026EPL최고의경기-fig-4.png",
+   "caption": "달력 2026 EPL 승점·득점 TOP5"
+  },
+  {
+   "type": "text",
+   "text": "두 시즌을 이어 붙이면 2026년 승점 1위는 아스널이에요. 36경기 78점, 4번만 졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "득점 1위는 37경기 68골의 맨시티예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "최소 실점은 아스널과 브라이튼이 30실점으로 같고, 무실점 경기도 17번씩 같아요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "반대로 첼시는 59골을 넣고 61골을 내줬어요. 무실점은 4번뿐이에요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "제임스의 생각: 2027년 최고의 경기는 빌라 경기일 확률이 높아요"
+  },
+  {
+   "type": "text",
+   "text": "저는 2026년 최고의 경기가 맨유 4-4 빌라라는 데 이견이 적다고 봐요.",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "첫째, 8골에 두 번의 두 골 차 추격까지, 기준 네 가지를 모두 채운 경기는 이 경기뿐이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "둘째, 역전승 36번 중 두 골 차 역전은 두 번뿐이라, 첼시의 0-2 역전도 그만큼 귀해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 숫자에는 우승 경쟁의 무게가 안 들어가요. 리버풀 원정 역전승을 1위로 꼽는 분도 있을 거예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "제 예상으로는 2027년 명승부 후보 1순위는 빌라 경기예요. 넣는 만큼 내주는 흐름이 1년 내내 이어졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여러분이 꼽는 2026년 EPL 최고의 경기는 무엇인가요? 직관이나 밤새 본 경기가 있다면 댓글로 남겨 주세요!",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 경기 결과, 전반 스코어, 득점·도움·PK·퇴장 이벤트는 API-Football(12월 30일 06:30 KST 기준, 2026년 1월 1일~12월 29일 종료 364경기)이에요. 날짜는 한국 시간이에요. TOP5 순위, 역전승 횟수, 홈·원정 비율, 달력 2026 승점·득점·실점 합산은 직접 계산했어요. 역전승은 선제골을 내주고 이긴 경기를 셌어요. 강등·승격 팀은 한 시즌만 들어가 순위 비교에서 뺐어요. 첼시 웨스트햄전 장면은 국내 언론 보도를 참고했어요. 원인 분석과 예상은 제 분석이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 썸네일 사진: 맨체스터 유나이티드 인스타그램",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "함께 보면 좋은 글",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "· 2026 해외축구 10대 사건, 1위는 스페인 월드컵?",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224528798398"
+  },
+  {
+   "type": "text",
+   "text": "· EPL 순위 17라운드, 빌라 5위 점프·브라이턴 4골 대승",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224533454289"
+  },
+  {
+   "type": "text",
+   "text": "· 맨유 노팅엄 평점, 17경기 만의 첫 무실점에 강등권 탈출",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224533419010"
+  },
+  {
+   "type": "text",
+   "text": "출처: API-Football(EPL 2025-26·2026-27 시즌 경기 결과, 전반 스코어, 득점·도움·카드 이벤트, 2026년 1월 1일~12월 29일 종료 364경기, 12월 30일 06:30 KST 기준), 국내 언론 보도(첼시 웨스트햄전 장면) (기록은 2026-12-30 06:30 KST 기준)",
+   "small": true
+  },
+  {
+   "type": "text",
+   "text": "#EPL #프리미어리그 #2026EPL #EPL최고의경기 #2026EPL최고의경기 #EPL기록 #EPL역전승 #맨유빌라 #맨유 #애스턴빌라 #도르구 #첼시웨스트햄 #리버풀맨시티 #맨시티 #홀란 #브로베이 #니콜라잭슨 #아스널 #해외축구 #해축"
+  }
+ ],
+ "sources": [
+  "https://www.api-football.com/",
+  "https://search.naver.com/search.naver?where=news&query=%EC%B2%BC%EC%8B%9C+%EC%9B%A8%EC%8A%A4%ED%8A%B8%ED%96%84+%EC%97%AD%EC%A0%84",
+  "https://search.naver.com/search.naver?where=news&query=%EB%A7%A8%EC%9C%A0+%EB%B9%8C%EB%9D%BC+4-4"
+ ]
+}
