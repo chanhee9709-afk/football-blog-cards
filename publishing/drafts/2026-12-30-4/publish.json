@@ -1,0 +1,417 @@
+{
+ "title": "EPL 감독 경질 위기 순위, 1월에 잘릴 감독은?",
+ "category": "데이터로 보는 축구",
+ "publish_at": "2026-12-30 07:30",
+ "visibility": null,
+ "threads_text": "",
+ "thumbnail_text": [
+  "EPL 감독 경질 위기,",
+  "1월에 잘릴 감독은?"
+ ],
+ "tags": [
+  "EPL감독경질위기순위",
+  "EPL감독경질",
+  "감독경질",
+  "프리미어리그",
+  "EPL",
+  "아르벨로아",
+  "풀럼",
+  "모예스",
+  "에버턴",
+  "포체티노",
+  "맨유",
+  "마르코로제",
+  "본머스",
+  "램파드",
+  "코번트리",
+  "토마스프랑크",
+  "입스위치",
+  "1월이적시장",
+  "해외축구",
+  "해축"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "2026-12-30-EPL감독경질위기-썸네일.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "이번 시즌 EPL은 벌써 감독 세 명이 경질됐어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "11월에 맨유 캐릭과 팰리스 사주 감독, 12월 20일엔 입스위치 게리 오닐 감독이 물러났어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그럼 다음은 누구일까요?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "EPL 19명 감독을 다섯 가지 기준으로 점수 매겨 EPL 감독 경질 위기 순위를 만들어 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-EPL감독경질위기-fig-1.png",
+   "caption": "EPL 감독 경질 위험도 19명"
+  },
+  {
+   "type": "quote",
+   "style": "frame",
+   "text": "EPL 감독 경질 위기 순위: 기준은 다섯 가지"
+  },
+  {
+   "type": "text",
+   "text": "점수는 100점 만점이고, 높을수록 위험해요. 기준마다 20점씩이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "① 순위 vs 기대예요. 지난 시즌 최종 순위를 기대치로 두고, 승격팀은 17위로 잡았어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 최근 8경기 승점, ③ 최근 8경기 득실이에요(API-Football, 12월 30일 기준).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "④ 부임 기간과 구단 상황이에요. 첫 시즌 5~6개월 차가 가장 위험하고, 막 부임한 감독은 낮게 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "⑤ 스카이스포츠·ESPN의 압박 보도예요. 두 매체가 모두 다루면 20점이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "근데 이거 처음 보면 헷갈리죠. 점수는 확률이 아니라, 위험 신호가 몇 개 켜졌는지 세는 방식이에요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "1위 아르벨로아(풀럼): 리그 9경기 무승"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-EPL감독경질위기-fig-3.png",
+   "caption": "경질 위험 TOP 5 점수 뜯어보기"
+  },
+  {
+   "type": "text",
+   "text": "풀럼 아르벨로아 감독이 84점으로 홀로 위험 구간이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "풀럼은 18위(승점 13)예요. 지난 시즌 11위 팀이 강등권에 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "최근 8경기 승점은 4점, 득실은 -10이에요. 리그 9경기 연속 무승이에요(스카이스포츠).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "12월 27일 홈에서 브라이턴에 0-4로 졌고, 홈 팬들의 야유가 쏟아졌어요(스카이스포츠).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "ESPN은 아르벨로아가 경질 위기에 있다고 전했어요. 다만 본인은 구단주의 신뢰를 느낀다고 말했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "12월 31일(목) 새벽 4시 30분 아스널, 1월 3일(일) 0시 노팅엄 원정이 이어져요. 일정이 쉽지 않아요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "2~3위 모예스·포체티노: 56점 동점"
+  },
+  {
+   "type": "text",
+   "text": "에버턴 모예스 감독은 56점이에요. 14위지만 리그 7경기 무승이에요(스카이스포츠).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "최근 8경기 승점 5점, 최근 5경기는 1무 4패예요. 12월 27일 선덜랜드전 0-2 패배 뒤 경질 구호가 나왔어요(ESPN).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 스카이스포츠는 구단이 변화를 줄 조짐은 없다고 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "맨유 포체티노 감독도 56점이에요. 맨유는 지난 시즌 3위에서 17위(승점 14)로 14계단 내려왔어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "포체티노 감독 부임 뒤 7경기는 2승 5패예요(API 선발 명단 감독 기준). 맨유는 아직 부진의 늪에서 다 빠져나오지 못했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그래도 12월 28일 노팅엄을 2-0으로 이기며 강등권을 벗어났고, 시즌 첫 리그 무실점이었어요(스카이스포츠).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "부임 7주째라 1월 경질 가능성은 모예스보다 낮게 봐요. 동점 순서는 최근 5경기 승점으로 정했어요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-EPL감독경질위기-fig-2.png",
+   "caption": "최근 8경기 승점 vs 기대 대비 순위"
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "4~5위 로제·램파드: 숫자는 다른 신호"
+  },
+  {
+   "type": "text",
+   "text": "본머스 로제 감독은 46점이에요. 지난 시즌 6위 팀이 12위로 내려왔어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "리그 5경기 무승, 최근 5경기 승점 2점이에요. 스카이스포츠는 공식전 7경기 무승이라며 '빨리 해법을 찾아야 한다'고 썼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "코번트리 램파드 감독은 44점이에요. 승격팀인데 16위라 순위는 기대 그대로예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "문제는 득실이에요. 득실 -19로 리그 최하위권이고, 12월 14일 홈에서 빌라에 0-6으로 졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 램파드는 2024년 11월부터 팀을 맡아 승격을 이끌었어요(API 감독 기록). 구단이 쉽게 바꿀 상황은 아니에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "참고로 팰리스 토마스 프랑크 감독은 36점, 6위예요. 19위지만 11월에 막 부임했고 압박 보도는 없었어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "원인 분석: 왜 풀럼만 빨간불이 다섯 개일까"
+  },
+  {
+   "type": "text",
+   "text": "① 기대와 결과의 차이가 커요. 지난 시즌 중위권 팀이 18위면 구단도 팬도 '실패'로 받아들여요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 이긴 경기가 없어요. 최근 9경기 무승 동안 무승부가 5번이라 버텼지만, 12월엔 브렌트퍼드·리즈·브라이턴에 내리 졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 실점이 늘었어요. 최근 3경기 0득점 9실점이에요(API 경기 결과).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "④ 첫 시즌 반년 차예요. 막 데려온 감독은 구단이 시간을 주지만, 반년이 지나면 판단을 내려요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "반대로 포체티노·프랑크는 11월에 부임해 아직 7경기만 치렀어요. 이번 시즌 이미 한 번 감독을 바꾼 구단이 두 달 만에 또 바꾸기는 부담이 커요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "이미 빈 자리: 입스위치는 누가 올까"
+  },
+  {
+   "type": "text",
+   "text": "입스위치는 12월 20일 브라이턴 원정 0-4 패배 뒤 게리 오닐 감독을 경질했어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "지금은 소네 알루코 코치가 대행으로 팀을 이끌어요. 첫 경기인 브렌트퍼드전은 0-0이었어요(스카이스포츠).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "ESPN은 입스위치가 카를로스 코르베란 감독과 협상이 많이 진전됐다고 전했어요(12월 28일). 공식 발표는 아직이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "입스위치는 12월 31일(목) 새벽 5시 15분 첼시를 홈으로 불러요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "안전한 감독: 아르테타·휘르첼러·파르케"
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-EPL감독경질위기-fig-4.png",
+   "caption": "안전한 감독 5명과 공석 입스위치"
+  },
+  {
+   "type": "text",
+   "text": "가장 안전한 감독은 파르케(리즈, 5점), 아르테타(아스널, 7점), 에메리(애스턴 빌라, 7점)예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "리즈는 지난 시즌 14위에서 6위로 올랐고, 최근 8경기에서 16점을 땄어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "브라이턴 휘르첼러 감독도 8위에서 3위로 올라섰어요. 득실 +25는 리그 1위예요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "토트넘 데 제르비 감독도 지난 시즌 17위 팀을 11위로 올렸어요. 위험도는 15점이에요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "제임스의 생각"
+  },
+  {
+   "type": "text",
+   "text": "저는 1월에 EPL 감독이 한 명 더 바뀐다면 아르벨로아일 가능성이 가장 높다고 봐요.",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "첫째, 다섯 기준 모두 위험 신호가 켜진 감독은 아르벨로아뿐이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "둘째, 다음 두 경기가 아스널, 노팅엄 원정이라 반등 계기가 쉽게 오지 않아요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 풀럼 구단주가 신뢰를 보낸다는 ESPN 보도가 있어요. 1월 이적시장 보강을 먼저 택할 수도 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "제 예상은 1월 안에 경질 1명(아르벨로아)이에요. 모예스는 2월까지 버티고, 포체티노는 시즌 끝까지 간다고 봐요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2026-12-30-EPL감독경질위기-tab-1.png",
+   "caption": "제임스의 생각, 생각을 바꿀 조건"
+  },
+  {
+   "type": "text",
+   "text": "하나만 생기면 지켜보고, 둘 이상 겹치면 순위를 바꿔요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여러분은 1월에 가장 먼저 잘릴 EPL 감독, 누구라고 보세요? 댓글로 남겨 주세요!",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 순위, 경기 결과, 경기별 선발 명단 감독, 감독 부임 시점, 2025-26 최종 순위는 API-Football(12월 30일 06:30 KST 기준)이에요. 글을 쓰는 시점에 진행 중이던 에버턴-맨시티 경기는 점수에 넣지 않았어요. 최근 8경기 승점·득실과 위험도 점수는 직접 계산했고, 점수 기준과 예상은 제 판단이에요. 팬 야유·구호, 구단 입장, 입스위치 감독 상황은 스카이스포츠와 ESPN(12월 26~28일) 보도예요. 에버턴은 API 선발 명단의 감독 표기가 시즌 중 바뀌지만, 모예스 체제가 이어진 것으로 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 썸네일: 네 팀 엠블럼 카드",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "함께 보면 좋은 글",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "· EPL 감독 대이동, 새 감독 11명 전반기 승자는?",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224530072575"
+  },
+  {
+   "type": "text",
+   "text": "· 맨유 강등 가나? 크리스마스 꼴찌 잔류는 단 4팀",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224524560888"
+  },
+  {
+   "type": "text",
+   "text": "· EPL 18라운드 일정, 아스널 4점 차 지킬까",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224533426203"
+  },
+  {
+   "type": "text",
+   "text": "출처: API-Football(EPL 순위, 경기 결과, 경기별 선발 명단 감독, 감독 부임 시점, 2025-26 최종 순위, 12월 30일 06:30 KST 기준), 스카이스포츠·ESPN(12월 26~28일 압박 보도, 입스위치 감독 상황) (기록은 2026-12-30 06:30 KST 기준)",
+   "small": true
+  },
+  {
+   "type": "text",
+   "text": "#EPL감독경질위기순위 #EPL감독경질 #감독경질 #프리미어리그 #EPL #아르벨로아 #풀럼 #모예스 #에버턴 #포체티노 #맨유 #마르코로제 #본머스 #램파드 #코번트리 #토마스프랑크 #입스위치 #1월이적시장 #해외축구 #해축"
+  }
+ ],
+ "sources": [
+  "https://www.skysports.com/football/news/13626795/fulham-0-4-brighton-alvaro-arbeloa-booed-as-jack-hinshelwood-scores-twice-in-dominant-premier-league-win-for-seagulls",
+  "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
+  "https://www.skysports.com/football/everton-vs-sunderland/report/559607",
+  "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
+  "https://www.skysports.com/football/news/13626810/man-utd-2-0-nottingham-forest-marcus-rashford-comes-to-mauricio-pochettinos-aid-as-united-move-out-of-relegation-zone",
+  "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+  "https://www.skysports.com/football/news/13626800/spurs-1-0-bournemouth-james-maddison-hits-winner-as-tottenham-see-off-cherries-in-premier-league-clash",
+  "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town",
+  "https://www.api-football.com/"
+ ]
+}
