@@ -1,0 +1,375 @@
+{
+ "title": "밀란 인테르 프리뷰, 무패 라치오와 5점 차 좁힐까",
+ "category": "일정·프리뷰",
+ "publish_at": "2027-01-01 07:30",
+ "visibility": null,
+ "threads_text": "",
+ "thumbnail_text": [
+  "밀란 인테르 프리뷰,",
+  "무패 라치오 따라잡을까"
+ ],
+ "tags": [
+  "밀란인테르프리뷰",
+  "몬차밀란",
+  "인테르사수올로",
+  "AC밀란",
+  "인테르",
+  "몬차",
+  "사수올로",
+  "세리에A",
+  "세리에A순위",
+  "세리에A우승경쟁",
+  "라치오",
+  "아모림",
+  "키부",
+  "풀리식",
+  "튀람",
+  "라우타로",
+  "구스타보바렐라",
+  "해외축구",
+  "해축"
+ ],
+ "blocks": [
+  {
+   "type": "image",
+   "file": "2027-01-01-밀란인테르프리뷰-썸네일.png",
+   "cover": true
+  },
+  {
+   "type": "text",
+   "text": "안녕하세요! 제임스입니다~",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "새해 복 많이 받으세요! 세리에A도 이번 주말 17라운드로 2027년을 시작해요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "AC 밀란은 1월 3일(일) 새벽 4시 45분 몬차 원정을 떠나요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "인테르는 같은 날 밤 8시 30분 산시로에서 사수올로를 만나요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "1위 라치오는 16경기 무패로 인테르보다 5점, 밀란보다 7점 앞서 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "밀란 인테르 프리뷰, 두 팀이 라치오와 차이를 좁힐 수 있을지 경기별로 볼게요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2027-01-01-밀란인테르프리뷰-fig-1.png",
+   "caption": "세리에A 순위와 17라운드 일정"
+  },
+  {
+   "type": "quote",
+   "style": "frame",
+   "text": "세리에A 우승 경쟁: 무패 라치오, 5점 뒤 인테르"
+  },
+  {
+   "type": "text",
+   "text": "라치오는 16경기 13승 3무, 승점 42로 1위예요(API-Football).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "2위 인테르는 승점 37, 3위 밀란은 35점이에요. 로마와 코모가 33점으로 바짝 붙어 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "라치오는 1월 2일(토) 밤 11시 17위 피오렌티나 원정을 먼저 치러요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그래서 밀란과 인테르는 라치오 결과를 보고 경기장에 들어가요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "라치오는 지난 12월 23일 슈퍼컵 결승에서도 인테르를 2-1로 이겼어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "몬차 밀란 프리뷰: 4경기 3승 몬차, 결장 6명 밀란"
+  },
+  {
+   "type": "image",
+   "file": "2027-01-01-밀란인테르프리뷰-fig-2.png",
+   "caption": "몬차 vs 밀란 예상 선발"
+  },
+  {
+   "type": "text",
+   "text": "밀란은 10승 5무 1패로 원정 8경기에서 지지 않았어요(4승 4무).",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 최근 리그 2경기는 나폴리와 코모에 연달아 1-1로 비겼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "결장자가 많아요. API 결장자 명단에 라비오·힐라·가비아·살레마커스·에스투피냔·추쿠에제가 올라 있어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "라비오(밀란)는 6골 6도움으로 팀 공격 포인트 1위예요. 국내 보도에 따르면 힐라 부상으로 수비 뎁스도 얇아졌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "몬차는 12위지만 최근 5경기 4승이에요. 유벤투스 원정 2-1, 코모 홈 2-0을 잡았어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "구스타보 바렐라(몬차)는 13골로 팀 26골의 절반을 넣었어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "몬차 밀란 원인 분석: 같은 3-4-2-1의 거울 싸움"
+  },
+  {
+   "type": "text",
+   "text": "① 두 팀 모두 3-4-2-1이에요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "아모림 감독의 밀란은 이번 시즌 리그 12경기를, 유리치 감독의 몬차도 12경기를 3-4-2-1로 치렀어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "근데 이거 처음 보면 헷갈리죠. 모양이 같으면 윙백끼리, 2선끼리 1대1로 맞물려요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 승부는 중앙 2선에서 나요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "밀란은 풀리식(7골)과 시세가 몬차 수비형 미드필더 뒤를 노려요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "몬차는 바렐라가 밀란 센터백 데 빈터를 끌어내고, 로빈슨·모타가 그 뒤로 뛰어들어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 힐라 공백, 토모리가 메울 것으로 봐요",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "힐라가 빠진 오른쪽 센터백은 토모리가 맡는다고 예상해요. 나폴리전에선 오른쪽 윙백으로 뛰었어요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "인테르 사수올로 프리뷰: 리그 최다 48골 vs 원정 1승"
+  },
+  {
+   "type": "image",
+   "file": "2027-01-01-밀란인테르프리뷰-fig-3.png",
+   "caption": "인테르 vs 사수올로 예상 선발"
+  },
+  {
+   "type": "text",
+   "text": "인테르는 키부 감독 아래 48골로 세리에A 최다 득점이에요. 홈에서는 7승 1무로 지지 않았어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "그런데 25실점은 상위 5팀 중 가장 많아요. 프로시노네와 4-4, 토리노와 3-3으로 비겼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "튀람(10골 3도움), 라우타로(7골 5도움), 프란체스코 피오 에스포지토(9골)가 공격을 이끌어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "왼쪽이 문제예요. 디마르코는 슈퍼컵 하프타임에 교체됐고, 허벅지 부상으로 결장자 명단에 올랐어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "카를루스 아우구스투도 빠져서, 슈퍼컵에서 디마르코 대신 들어간 디우프가 왼쪽 윙백을 맡는다고 봤어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "사수올로는 15위, 원정 8경기 1승 1무 6패예요. 주포 베라르디가 경고 누적으로 못 나와요.",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "관전 포인트: 몬차 밀란·인테르 사수올로"
+  },
+  {
+   "type": "text",
+   "text": "몬차 밀란에서는",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "① 라비오 없는 밀란, 풀리식이 원정 무패를 이어 줄까?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "② 13골 구스타보 바렐라, 밀란 스리백을 흔들까?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "인테르 사수올로에서는",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "③ 디마르코 없는 왼쪽, 디우프가 크로스를 대신할까?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "④ 베라르디 빠진 사수올로, 라우리엔테 역습으로 인테르 실점 습관을 찌를까?",
+   "bold": false
+  },
+  {
+   "type": "quote",
+   "style": "quote",
+   "text": "제임스의 생각"
+  },
+  {
+   "type": "text",
+   "text": "제 예상은 몬차 1대 1 밀란, 인테르 3대 1 사수올로예요.",
+   "bold": true
+  },
+  {
+   "type": "text",
+   "text": "첫째, 밀란은 원정에서 지지 않지만 최근 2경기 연속 1-1이에요. 라비오까지 빠지면 결정력이 더 떨어져요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "둘째, 몬차는 최근 5경기 4승의 흐름이에요. 바렐라가 한 골은 넣는다고 봐요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "셋째, 인테르는 홈 무패에 지난 시즌 두 번의 맞대결도 2-1, 5-0으로 이겼어요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "다만 인테르는 최근 리그 3경기에서 8실점이에요. 사수올로도 한 골은 넣는다고 볼게요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "제 예상대로면 라치오가 이기는 경우 인테르는 5점 차를 지키고, 밀란은 9점 차로 벌어져요.",
+   "bold": false
+  },
+  {
+   "type": "image",
+   "file": "2027-01-01-밀란인테르프리뷰-tab-1.png",
+   "caption": "제임스의 생각, 생각을 바꿀 조건"
+  },
+  {
+   "type": "text",
+   "text": "하나만 나오면 지켜보고, 둘 이상 겹치면 예상을 바꿔요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "여러분은 이번 주말 인테르와 밀란 중 누가 라치오와 차이를 더 좁힐 것 같나요?",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "댓글로 두 경기 예상 스코어 남겨 주세요!",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 순위·홈원정 성적, 일정·결과, 감독, 포메이션, 선수 시즌 기록, 선발 그리드, 결장자 명단, 상대 전적은 API-Football(1월 1일 06:30 KST) 기준이에요. 경기 시간은 한국 시간이에요. 힐라 부상과 인테르 윙백 상황은 국내 언론 보도예요. 예상 선발과 스코어, 원인 분석은 제 분석이에요.",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "※ 썸네일 사진: Werner100359 / Wikimedia Commons (CC BY-SA 4.0) (이번 경기가 아닌 인테르 경기 장면)",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "함께 보면 좋은 글",
+   "bold": false
+  },
+  {
+   "type": "text",
+   "text": "· 이삭센 2골, 라치오 슈퍼컵 우승…인테르 라치오 평점",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224527400955"
+  },
+  {
+   "type": "text",
+   "text": "· 유럽 5대리그 순위, 바르사 독주·레버쿠젠은 1점 차",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224537554031"
+  },
+  {
+   "type": "text",
+   "text": "· 유럽 5대리그 최다 득점 팀은? 최소 실점은 브라이튼",
+   "tight": true
+  },
+  {
+   "type": "text",
+   "text": "https://blog.naver.com/chanheejk/224526001377"
+  },
+  {
+   "type": "text",
+   "text": "출처: API-Football(세리에A 순위·홈원정 성적, 일정·결과, 감독, 팀 포메이션, 선수 시즌 기록, 선발 그리드, 결장자 명단, 상대 전적, 1월 1일 06:30 KST 기준), 국내 언론 보도(힐라 부상, 인테르 윙백 상황) (기록은 2027-01-01 06:30 KST 기준)",
+   "small": true
+  },
+  {
+   "type": "text",
+   "text": "#밀란인테르프리뷰 #몬차밀란 #인테르사수올로 #AC밀란 #인테르 #몬차 #사수올로 #세리에A #세리에A순위 #세리에A우승경쟁 #라치오 #아모림 #키부 #풀리식 #튀람 #라우타로 #구스타보바렐라 #해외축구 #해축"
+  }
+ ],
+ "sources": [
+  "https://www.api-football.com/",
+  "https://search.naver.com/search.naver?where=news&query=%EC%9D%B8%ED%85%8C%EB%A5%B4+%EB%94%94%EB%A7%88%EB%A5%B4%EC%BD%94",
+  "https://search.naver.com/search.naver?where=news&query=%EB%B0%80%EB%9E%80+%ED%9E%90%EB%9D%BC+%EB%B6%80%EC%83%81"
+ ]
+}
